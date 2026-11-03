@@ -18,5 +18,16 @@ wynik operacji. Przy błędnym tekście wyświetl komunikat.
 - Wyświetl liczbę arkuszy przez obie zmienne wskazujące drukarkę oraz wcześniej zapisaną liczbę typu int. Wyjaśnij otrzymane wyniki.
 
 */
+using PrinterTask;
 
-PrinterTask
+string name;
+int paper = 0;
+
+do
+{
+    Console.WriteLine("Podaj imię: ");
+    name = Console.ReadLine();
+    Console.WriteLine("Podaj ilośc papieru: ");
+    int.TryParse(Console.ReadLine(), out paper);
+} while (name == null && paper == 0);
+Printer printerObject1 = new Printer(name, paper);
